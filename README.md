@@ -10,7 +10,7 @@
 - Seraient en conflit avec un groupe de bandits nommé "Les 7 Pêchés Capitaux" de Faillaise, pour une question d'image et de nom.
 - Auraient mis en déroute la Garde de Blancherive
 - Auraient en leur possession des équipements de divers châtelleries et comtés.
--  
+-  Se déplaceraient en charette par moment
 
 ## Liste des Victimes ou Personnes en lien
 |Nom|Lien au dossier|Statut/profession|
