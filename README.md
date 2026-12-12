@@ -33,7 +33,6 @@ Femme, accent prononcé, posture noble, tenue Bosmer, casque intégral et gantel
 - Zone de présence : Se cacheraient aux alentours de Rivebois. Seraient majoritairement actif entre Aubétoile et Vendeaume le 08 Soirétoile. Un rapport indique une attaque de même type à Morthal le 10 Soirétoile (Un homme et une femme en casque Dwemer, arc Dwemer enchanté).
 - Selon Aubétoile, côtoieraient La Croisée et Cap Granite. Ils utiliseraient Le Repaire des Brise-Argent, un tertre en dessous du Fort Dunstadt, comme lieu de rassemblement. Aubétoile y mènerait des excursions afin de les attraper.
 - Selon Aubétoile : agissent entre 00h et 8h du matin. Selon Morthal, agissent à 0h du matin.
+<img width="1300" height="867" alt="pecheurs" src="https://github.com/user-attachments/assets/d6d47c4a-5b12-4b4a-bc0f-299ec020e335" />
 
-## A FAIRE
-- Interroger le capitaine de Morthal Veesh-Du-Nord.
-- Demander à l'Office Diplomatique de contacter Vendeaume afin de partager les informations, ceux-ci refusant tant que la Diplomatie Impériale n'a pas agit.
+
