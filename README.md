@@ -10,6 +10,7 @@
 - Auraient mis en déroute la Garde de Blancherive
 - Auraient en leur possession des équipements de divers châtelleries et comtés. Auraient voler une armure de recrue de Vendeaume, forgeable. N'aurait rien d'autre d'Estemarche.
 -  Se déplaceraient en charette par moment
+-  Deux femmes potentiellement liés, une casque Dwemer, l'autre casque Falmer. Armes Ayléide et Orsimer enchantées. Rapport de Morthal du 3 Soirétoile.
 
 ## Liste des Victimes ou Personnes en lien
 |Nom|Lien au dossier|Statut/profession|
@@ -17,6 +18,7 @@
 |Skjora Cendre-Coeur| Victime de Morthal|Sergente de la Garde de Bruma|
 |Songe-Les-Profondeurs|Victime de Morthal|Couturier de Morthal|
 |Stellari|Rapporteur de Fordhiver|Garde et Membre de la Cour de Fortdhiver|
+|Oberik Krahgard|Victime de Morthal|Capitaine de la Garde de Morthal|
 
 ## Descriptions physiques
 
