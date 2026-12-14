@@ -21,7 +21,7 @@
 |Stellari|Rapporteur de Fordhiver|Garde et Membre de la Cour de Fortdhiver|
 |Oberik Krahgard|Victime de Morthal|Capitaine de la Garde de Morthal|
 |Alaric Varenne|Victime de La Croisée|Employée de l'atelier de couture "La Poule d'Or"|
-||Maelle|Victime de Blancherive|Statut inconnu|
+|Maelle|Victime de Blancherive|Statut inconnu|
 
 ## Descriptions physiques
 
