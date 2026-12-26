@@ -4,13 +4,15 @@
 ---
 ## Informations générales
 
-- Équipements : Casques Dwemers pour tous. Bâtons de Magicka pour certains. Armes enchantées de haute qualités pour d'autres. Armure Bosmer pour certains, capes noirs.
+- Équipements : Casques Dwemers pour tous. Bâtons de Magicka pour certains. Armes enchantées de haute qualités pour d'autres. Armure Bosmer pour certains, capes noirs. Au 25 Sombrétoile : auraient des équipements Dwemers Intégraux.
 - Nombre : Du fait que chacun de ses membres se nomment par un pêchés, nous pouvons deviner le nombre de 7 membres. Cela reste spéculations. 3 membres ont été formellement identifiés, dont 2 surnommés.
 - Seraient en conflit avec un groupe de bandits nommé "Les 7 Pêchés Capitaux" de Faillaise, pour une question d'image et de nom.
 - Auraient mis en déroute la Garde de Blancherive
 - Auraient en leur possession des équipements de divers châtelleries et comtés. Auraient voler une armure de recrue de Vendeaume, forgeable. N'aurait rien d'autre d'Estemarche.
 -  Se déplaceraient en charette par moment
 -  Deux femmes potentiellement liés, une casque Dwemer, l'autre casque Falmer. Armes Ayléide et Orsimer enchantées. Rapport de Morthal du 3 Soirétoile.
+-  Certains membres sembleraient insensibles aux attaques physiques.
+- Seraient dotés d'un mage de Guérison Adepte à minima (sort de relevage du sol) ainsi que d'un conjurateur de niveau inconnu. Impossibles à identifier depuis l'Académie de Fortdhiver.
 
 ## Liste des Victimes ou Personnes en lien
 
@@ -22,6 +24,7 @@
 |Oberik Krahgard|Victime de Morthal|Capitaine de la Garde de Morthal|
 |Alaric Varenne|Victime de La Croisée|Employée de l'atelier de couture "La Poule d'Or"|
 |Maelle|Victime de Blancherive|Statut inconnu|
+|Kah-Shir Sombre-Griffe|Victime de Valtheim|Percepteur d'Impôts Impérial|
 
 ## Descriptions physiques
 
@@ -32,7 +35,7 @@ Se serait présenté sous le nom de "Coco le Chaurus", parlant de lui à la troi
 Semble avoir des griefs contre le Jarl de Morthal.
 
 ### Envie
-Femme, accent prononcé, posture noble, tenue Bosmer, casque intégral et gantelets Dwemer, Arc Nordique Gravé, Flèches Nordique Gravées, Épée Ayléide Enchantée de runes de foudre, gants Dwemer.
+Femme, accent prononcé, posture noble, tenue Bosmer, casque intégral et gantelets Dwemer, Arc Nordique Gravé, Flèches Nordique Gravées, Épée Ayléide Enchantée de runes de foudre, gants Dwemer. Semble prendre la relève du commandement du groupe
 
 ## Localisation
 
