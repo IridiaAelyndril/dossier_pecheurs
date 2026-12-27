@@ -51,6 +51,8 @@ Lieux d'attaques recensés :
 - Folpertuis, Date inconnue
 - Fortdhiver, 10 Soirétoile
 - Solitude, 8 Soirétoile
+- Tours de Valtheim, 25 Soirétoile
+- Markarth, 27 Soirétoile
 
 ## Biens volés
 - Armures des Compagnons
